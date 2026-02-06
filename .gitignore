@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+user_data/
+logs/
+scripts/
+*.log
+*.png
+*.html
+.env
+.DS_Store

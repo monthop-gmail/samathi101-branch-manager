@@ -1,0 +1,21 @@
+{
+    "name": "samathi101-approval",
+    "version": "1.0.0",
+    "description": "MCP server for student approval on samathi101.com",
+    "main": "build/index.js",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node build/index.js",
+        "dev": "tsc --watch",
+        "login": "node build/index.js --login"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.0.1",
+        "playwright": "^1.58.1"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.19",
+        "typescript": "^5.3.3"
+    }
+}
