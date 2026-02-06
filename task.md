@@ -1,0 +1,39 @@
+# Task: Implement and Verify list_members_v6
+
+- [x] Investigate current implementation of `list_members_v6` <!-- id: 0 -->
+- [x] Verify `MEMBER_URL` connectivity and content <!-- id: 1 -->
+- [x] Refine `handleListDiscovery` or create specific handler for members if needed <!-- id: 2 -->
+- [x] Test the tool functionality <!-- id: 3 -->
+- [x] Resolve browser profile lock (`SingletonLock`) <!-- id: 4 -->
+- [x] Perform manual login and save `storage.json` (`npm run login`) <!-- id: 5 -->
+    - [x] Refine login logic to prevent premature save <!-- id: 5.1 -->
+- [x] Verify `list_courses`, `list_news`, and `list_pending_students_v6` after auth <!-- id: 6 -->
+- [x] Explore and implement tool for adding courses <!-- id: 7 -->
+    - [x] Add `--explore` flag for direct page analysis <!-- id: 7.1 -->
+    - [x] Analyze `https://samathi101.com/branch/9/course/add` structure <!-- id: 7.2 -->
+    - [x] Implement `add_course` tool <!-- id: 7.3 -->
+    - [x] Verify `add_course` tool with dry-run test <!-- id: 7.4 -->
+- [x] Research internal API availability for faster actions <!-- id: 8 -->
+    - [x] Capture network traffic during page load/actions <!-- id: 8.1 -->
+    - [x] Identify candidate API endpoints and authentication headers <!-- id: 8.2 -->
+    - [x] Plan hybrid "API-first, UI-fallback" implementation <!-- id: 8.3 -->
+- [x] Implement Hybrid Strategy <!-- id: 9 -->
+    - [x] Create API helpers (token, branch ID) <!-- id: 9.1 -->
+    - [x] Refactor `list_members_v6` to use API <!-- id: 9.2 -->
+    - [x] Verify `list_members_v6` API functionality <!-- id: 9.3 -->
+- [ ] Implement Member Management Tools <!-- id: 10 -->
+    - [x] Explore "Invite Member" (เชิญสมาชิก) functionality <!-- id: 10.1 -->
+    - [x] Explore "Add Member" (เพิ่มสมาชิก) functionality <!-- id: 10.2 -->
+    - [x] Implement `invite_member` tool <!-- id: 10.3 -->
+    - [x] Implement `add_member` tool <!-- id: 10.4 -->
+    - [x] Implement `add_member` tool <!-- id: 10.4 -->
+    - [x] Verify both tools <!-- id: 10.5 -->
+- [x] Implement Branch Edit Tool <!-- id: 11 -->
+    - [x] Explore `branch/9/edit` page structure <!-- id: 11.1 -->
+    - [x] Implement `edit_branch` tool <!-- id: 11.2 -->
+    - [x] Verify with `--test-edit-branch` <!-- id: 11.3 -->
+
+- [x] Final Cleanup and Documentation <!-- id: 12 -->
+    - [x] Move temporary scripts to `scripts/` <!-- id: 12.1 -->
+    - [x] Create GitHub repository and push code <!-- id: 12.2 -->
+    - [x] Update documentation <!-- id: 12.3 -->
